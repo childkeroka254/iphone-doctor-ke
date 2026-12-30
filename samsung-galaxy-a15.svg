@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+  <title id="title">Samsung Galaxy A15 illustrative artwork</title>
+  <desc id="desc">Front and back views of a blue smartphone with three separate rear camera lenses.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f5f5"/><stop offset="1" stop-color="#dfe5e8"/></linearGradient>
+    <linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5a83b1"/><stop offset="1" stop-color="#294f7d"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b3d2e7"/><stop offset=".52" stop-color="#4879a1"/><stop offset="1" stop-color="#223e63"/></linearGradient>
+  </defs>
+  <rect width="720" height="520" rx="26" fill="url(#background)"/>
+  <ellipse cx="360" cy="451" rx="215" ry="24" fill="#15201a" opacity=".12"/>
+  <g transform="rotate(-6 260 250)">
+    <rect x="163" y="58" width="198" height="392" rx="29" fill="#142238"/>
+    <rect x="170" y="65" width="184" height="378" rx="24" fill="url(#back)"/>
+    <g fill="#17263a" stroke="#b8cbdd" stroke-width="3">
+      <circle cx="202" cy="107" r="15"/><circle cx="202" cy="151" r="15"/><circle cx="202" cy="195" r="15"/>
+    </g>
+    <g fill="#d8e4ed"><circle cx="202" cy="107" r="8"/><circle cx="202" cy="151" r="8"/><circle cx="202" cy="195" r="8"/></g>
+    <circle cx="202" cy="238" r="8" fill="#e7dfc7"/>
+    <text x="264" y="278" fill="#f1f5f8" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" opacity=".85">GALAXY</text>
+  </g>
+  <g transform="rotate(6 453 250)">
+    <rect x="371" y="58" width="198" height="392" rx="29" fill="#142238"/>
+    <rect x="378" y="65" width="184" height="378" rx="23" fill="url(#screen)"/>
+    <path d="M381 273 Q469 183 559 128 L559 438 Q482 437 434 406 Q404 387 381 352Z" fill="#e0eef4" opacity=".28"/>
+    <rect x="451" y="72" width="38" height="12" rx="6" fill="#17283c"/>
+  </g>
+</svg>
